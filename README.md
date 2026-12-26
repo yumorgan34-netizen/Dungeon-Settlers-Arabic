@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0.0**](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.1**](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Dungeon-Settlers-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,9 +23,9 @@
 | **اللعبة** | Dungeon Settlers |
 | **المعرّف على Steam** | [2798330](https://store.steampowered.com/app/2798330) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0.0 — 2026-12-26 |
+| **الإصدار** | v1.0.1 — 2026-12-26 |
 | **نسخة اللعبة المختبرة** | 0.4.42 |
-| **حجم الحزمة** | 78 م.ب |
+| **حجم الحزمة** | 80 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
 ## ما الذي يشمله
@@ -43,7 +43,7 @@
 
 ## التثبيت
 
-1. نزّل الحزمة `Dungeon_Settlers_ar_v1.0.0.zip` وفك ضغطها في مجلد فارغ.
+1. نزّل الحزمة `Dungeon_Settlers_ar_v1.0.1.zip` وفك ضغطها في مجلد فارغ.
 2. شغّل `DungeonSettlersArabic.exe`.
 3. تأكّد من مجلد اللعبة (المجلد الذي فيه `DungeonSettlers.exe`). يكتشف البرنامج المجلد تلقائيًا من Steam عادةً؛ إن لم يظهر فاضغط **استعراض**.
 4. اضغط **ثبّت التعريب**.
@@ -57,7 +57,7 @@ DungeonSettlersArabic.exe --install --game "مسار مجلد اللعبة"
 
 البرنامج لا يحتاج Python ولا اتصالًا بالإنترنت. يتحقق من ملفات اللعبة، ويأخذ نسخة احتياطية من كل ملف أصلي، ثم يثبّت التعريب. لا تُلمس ملفات الحفظ.
 
-> **أول تشغيل:** قد يستغرق من دقيقة إلى ثلاث دقائق لتجهيز ملفات توافق المحرك تلقائيًا. انتظر حتى تظهر شاشة اللعبة ولا تغلقها.
+> **أول تشغيل:** قد يستغرق من دقيقة إلى ثلاث دقائق لتجهيز ملفات توافق المحرك تلقائيًا، دون الحاجة إلى إنترنت. انتظر حتى تظهر شاشة اللعبة ولا تغلقها.
 
 ## الإزالة والاستعادة
 
@@ -75,7 +75,7 @@ DungeonSettlersArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Dungeon_Settlers_ar_v1.0.0.zip SHA256
+certutil -hashfile Dungeon_Settlers_ar_v1.0.1.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -94,6 +94,12 @@ certutil -hashfile Dungeon_Settlers_ar_v1.0.0.zip SHA256
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.0.1 — 2026-12-26
+
+- تضمين مكتبات Unity الأساسية داخل الحزمة، فأول تشغيل لم يعد يحتاج اتصالًا بالإنترنت.
+- إصلاح بيانات النسخة الأصلية في الحزمة ليعمل التحديث والإزالة بشكل صحيح.
+- التعريب نفسه: 8,838 نصًا، بخط عربي واتجاه صحيح.
 
 ### v1.0.0 — 2026-12-26
 
@@ -122,6 +128,6 @@ certutil -hashfile Dungeon_Settlers_ar_v1.0.0.zip SHA256
 
 An Arabic localization for **Dungeon Settlers** (Steam appid 2798330). It covers 8,838 translatable strings: menus, settings, items, skills, inscriptions, tooltips and narrative text, with an embedded Arabic TMP font, shaping, RTL layout and right alignment.
 
-**Install:** close the game, unzip `Dungeon_Settlers_ar_v1.0.0.zip`, run `DungeonSettlersArabic.exe`, press install, then start the game from Steam. The first launch may take 1–3 minutes while BepInEx prepares the IL2CPP interop assemblies. The launcher keeps a backup and restores it on removal. Steam → Verify integrity of game files also works.
+**Install:** close the game, unzip `Dungeon_Settlers_ar_v1.0.1.zip`, run `DungeonSettlersArabic.exe`, press install, then start the game from Steam. The first launch may take 1–3 minutes while BepInEx generates the IL2CPP interop assemblies locally — no internet connection is required. The launcher keeps a backup and restores it on removal. Steam → Verify integrity of game files also works.
 
 This repository distributes translation files only — no game assets. The game and its assets belong to their owners.
